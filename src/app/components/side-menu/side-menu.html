@@ -1,0 +1,21 @@
+<aside class="sidebar">
+    <ul>
+      <li><a routerLink="/empresas">Empresas</a></li>
+      <li><a (click)="toggleSubmenus1()">Cálculo de Impostos</a></li>
+      <div class="submenus" *ngIf="showSubmenus1">
+        <ul>
+            <li><a>Smples Nacional</a></li>
+        </ul>
+      </div>
+      <li><a (click)="toggleSubmenus2()">Configurações</a></li>
+      <div class="submenus" *ngIf="showSubmenus2">
+        <ul>
+          <li><a routerLink="/notas">Lançamento de Notas</a></li>
+          <li><a routerLink="/usuarios">Usuários</a></li>
+          <li><a routerLink="/anexos">Anexos</a></li>
+          <li><a routerLink="/aliquotas">Alíquotas</a></li>
+          <li><a routerLink="/regimes-tributarios">Regimes Tributários</a></li>
+        </ul>
+      </div>
+    </ul>
+</aside>

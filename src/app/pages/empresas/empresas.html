@@ -1,0 +1,16 @@
+<div>
+    <button (click)="openModal()">Incluir</button>
+</div>
+
+<app-modal [show]="showModal" (closeModal)="showModal = false">
+  <h2 modal-title>Confirmação</h2>
+
+  <div modal-body>
+    Tem certeza que deseja continuar?
+  </div>
+
+  <div modal-footer>
+    <button (click)="showModal = false">Cancelar</button>
+    <button (click)="confirm()">Confirmar</button>
+  </div>
+</app-modal>

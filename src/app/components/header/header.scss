@@ -1,0 +1,20 @@
+.header {
+  height: 60px;
+  background-color: #1976d2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+  padding: 0 20px;
+
+  .header-nav {
+    display: flex;
+    gap: 15px;
+
+    .btn {
+      background: none;
+      color: #fff;
+      border: none;
+    }
+  }
+}

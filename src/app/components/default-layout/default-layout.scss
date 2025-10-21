@@ -1,0 +1,9 @@
+.main-layout {
+  display: flex;
+}
+
+.content {
+  margin-left: 220px; /* igual à largura do sidebar */
+  padding: 20px;
+  width: calc(100% - 220px);
+}
