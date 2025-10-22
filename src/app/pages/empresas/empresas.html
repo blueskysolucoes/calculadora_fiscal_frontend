@@ -2,15 +2,54 @@
     <button (click)="openModal()">Incluir</button>
 </div>
 
+    <form [formGroup]="form" (ngSubmit)="submit()">
 <app-modal [show]="showModal" (closeModal)="showModal = false">
-  <h2 modal-title>Confirmação</h2>
+  <h2 modal-title>Cadastro de Empresas</h2>
 
   <div modal-body>
-    Tem certeza que deseja continuar?
+      <label>Razão Social:</label>
+      <input type="text" formControlName="razao_social" name="razao_social" required />
+      <br />
+
+      <label>CNPJ:</label>
+      <input type="number" formControlName="cnpj" name="cnpj" required />
+      <br />
+
+      <label>Município:</label>
+      <input type="text" formControlName="municipio" name="municipio" required />
+      <br />
+
+      <label>Permissão:</label>
+      <select formControlName="tributacao" name="tributacao" required>
+        <option value="simples">Simples Nacional</option>
+        <option value="lucro_real">Lucro Real</option>
+        <option value="lucro_presumido">Lucro Presumido</option>
+      </select>
+      <br />
+
+      <fieldset>
+        <legend>Anexos:</legend>
+
+        <input type="checkbox" id="option1" formControlName="anexo1" name="anexo1" value="1">
+        <label for="option1">I</label><br>
+
+        <input type="checkbox" id="option2" formControlName="anexo2" name="anexo2" value="2">
+        <label for="option2">II</label><br>
+
+        <input type="checkbox" id="option3" formControlName="anexo3" name="anexo3" value="3">
+        <label for="option3">III</label><br>
+
+        <input type="checkbox" id="option4" formControlName="anexo4" name="anexo4" value="4">
+        <label for="option4">IV</label><br>
+
+        <input type="checkbox" id="option5" formControlName="anexo5" name="anexo5" value="5">
+        <label for="option5">V</label><br>
+      </fieldset>
   </div>
 
   <div modal-footer>
     <button (click)="showModal = false">Cancelar</button>
-    <button (click)="confirm()">Confirmar</button>
+    <button type="submit">Confirmar</button>
   </div>
 </app-modal>
+    </form>
